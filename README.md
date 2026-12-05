@@ -1,7 +1,7 @@
 # Code and results: GWO-optimised RBF learning for overloaded sensor uplinks and hybrid solar-wind forecasting
 
 Companion deposit of the article by K. T. Tasneem, S. A. J. Francis and N. A. Khan (Scientific Reports, revision 1).
-DOI of this deposit: {{ZENODO_DOI}}. Licence: MIT (code); generated results CC BY 4.0.
+Repository: https://github.com/Nadeemkhan1023/GWO-RBF-hybrid-forecasting. Licence: MIT (code); generated results CC BY 4.0.
 
 ## Data (not redistributed; download and place as below, paths set at the top of `data.py`)
 * Solar Power Generation Data (A. Kannal, Kaggle, 2020): https://www.kaggle.com/datasets/anikannal/solar-power-generation-data
