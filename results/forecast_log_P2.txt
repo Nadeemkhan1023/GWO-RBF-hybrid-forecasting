@@ -1,0 +1,58 @@
+266 tasks on 2 workers
+[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+[Parallel(n_jobs=2)]: Done   1 tasks      | elapsed:   57.0s
+[Parallel(n_jobs=2)]: Done   4 tasks      | elapsed:  1.8min
+[Parallel(n_jobs=2)]: Done   9 tasks      | elapsed:  4.1min
+[Parallel(n_jobs=2)]: Done  14 tasks      | elapsed:  6.6min
+[Parallel(n_jobs=2)]: Done  21 tasks      | elapsed:  9.8min
+[Parallel(n_jobs=2)]: Done  28 tasks      | elapsed: 13.4min
+[Parallel(n_jobs=2)]: Done  37 tasks      | elapsed: 20.2min
+[Parallel(n_jobs=2)]: Done  46 tasks      | elapsed: 24.7min
+[Parallel(n_jobs=2)]: Done  57 tasks      | elapsed: 29.5min
+[Parallel(n_jobs=2)]: Done  68 tasks      | elapsed: 33.8min
+[Parallel(n_jobs=2)]: Done  81 tasks      | elapsed: 38.4min
+[Parallel(n_jobs=2)]: Done  94 tasks      | elapsed: 44.8min
+[Parallel(n_jobs=2)]: Done 109 tasks      | elapsed: 46.6min
+[Parallel(n_jobs=2)]: Done 124 tasks      | elapsed: 47.2min
+[Parallel(n_jobs=2)]: Done 141 tasks      | elapsed: 48.4min
+[Parallel(n_jobs=2)]: Done 158 tasks      | elapsed: 52.3min
+[Parallel(n_jobs=2)]: Done 177 tasks      | elapsed: 54.9min
+[Parallel(n_jobs=2)]: Done 196 tasks      | elapsed: 55.1min
+[Parallel(n_jobs=2)]: Done 217 tasks      | elapsed: 55.8min
+[Parallel(n_jobs=2)]: Done 238 tasks      | elapsed: 57.9min
+[Parallel(n_jobs=2)]: Done 261 tasks      | elapsed: 59.4min
+[Parallel(n_jobs=2)]: Done 266 out of 266 | elapsed: 59.4min finished
+                                      MAE    RMSE   MAPE_%      R2
+dataset horizon model                                             
+HYB-P2  1       ANN                0.0380  0.0651  24.9710  0.8011
+                CNN                0.0412  0.0688  26.3276  0.7774
+                DNN                0.0374  0.0639  24.2620  0.8081
+                GBM                0.0388  0.0660  25.1659  0.7953
+                GRU                0.0355  0.0626  23.0919  0.8161
+                GWO-RBFNN          0.0355  0.0625  23.2936  0.8166
+                GWO-RBFNN (no FW)  0.0354  0.0621  23.4052  0.8193
+                LSTM               0.0357  0.0633  23.5065  0.8122
+                PSO-RBFNN          0.0360  0.0630  23.5089  0.8139
+                Persistence        0.0382  0.0690  25.7218  0.7768
+                RBFNN              0.0485  0.0778  29.8535  0.7161
+                RNN                0.0358  0.0631  23.2278  0.8132
+                RS-RBFNN           0.0360  0.0625  23.4969  0.8167
+                Ridge              0.0364  0.0646  24.1717  0.8040
+                SVR                0.0363  0.0631  23.7138  0.8134
+                WOA-RBFNN          0.0370  0.0643  24.3003  0.8061
+        4       ANN                0.0649  0.1046  40.7385  0.4873
+                CNN                0.0760  0.1142  43.0929  0.3881
+                DNN                0.0692  0.1089  42.8005  0.4437
+                GBM                0.0664  0.1043  43.5825  0.4903
+                GRU                0.0653  0.1066  40.1951  0.4671
+                GWO-RBFNN          0.0633  0.1051  40.0390  0.4828
+                GWO-RBFNN (no FW)  0.0631  0.1044  39.0537  0.4890
+                LSTM               0.0630  0.1039  39.2767  0.4942
+                PSO-RBFNN          0.0632  0.1050  40.0579  0.4830
+                Persistence        0.0741  0.1206  49.5146  0.3190
+                RBFNN              0.0683  0.1079  41.3884  0.4541
+                RNN                0.0643  0.1059  40.0515  0.4748
+                RS-RBFNN           0.0644  0.1065  40.9796  0.4683
+                Ridge              0.0678  0.1086  43.3250  0.4471
+                SVR                0.0624  0.1048  39.9625  0.4859
+                WOA-RBFNN          0.0646  0.1050  41.4612  0.4831

@@ -1,0 +1,64 @@
+kind,method,scheme,seed,threshold_dB
+link PER=1%,gwo_rbf,cc,0,-0.38880261196187327
+link PER=1%,gwo_rbf,cc,1,-0.4921689999560528
+link PER=1%,gwo_rbf,cc,2,-0.35825969906114796
+link PER=1%,gwo_rbf,nc,0,-1.2102573770978062
+link PER=1%,gwo_rbf,nc,1,-1.1396770250999837
+link PER=1%,gwo_rbf,nc,2,-0.9858823624775745
+link PER=1%,gwo_rbf,none,0,8.337923834629153
+link PER=1%,gwo_rbf,none,1,8.446187310983888
+link PER=1%,gwo_rbf,none,2,8.712380357176349
+link PER=1%,ml,cc,0,0.435269076557774
+link PER=1%,ml,cc,1,0.3996725033564044
+link PER=1%,ml,cc,2,0.3439361941714434
+link PER=1%,ml,nc,0,-0.27422126368673827
+link PER=1%,ml,nc,1,-0.40842735909970274
+link PER=1%,ml,nc,2,-0.46314341292792016
+link PER=1%,ml,none,0,9.342460562671553
+link PER=1%,ml,none,1,9.035605315369695
+link PER=1%,ml,none,2,9.491011132984518
+link PER=1%,mmse,none,0,
+link PER=1%,mmse,none,1,
+link PER=1%,mmse,none,2,
+link PER=1%,mmse_sic,cc,0,1.0011240830740147
+link PER=1%,mmse_sic,cc,1,1.0781926021967059
+link PER=1%,mmse_sic,cc,2,0.8524401165489894
+link PER=1%,mmse_sic,nc,0,0.6840962570865944
+link PER=1%,mmse_sic,nc,1,0.8727392710022103
+link PER=1%,mmse_sic,nc,2,0.7312489810093915
+link PER=1%,mmse_sic,none,0,
+link PER=1%,mmse_sic,none,1,
+link PER=1%,mmse_sic,none,2,
+link PER=1%,rbf,none,0,9.342460562671553
+link PER=1%,rbf,none,1,9.03322233182608
+link PER=1%,rbf,none,2,9.493593017925479
+e2e within 0.5%,gwo_rbf,cc,0,2.0
+e2e within 0.5%,gwo_rbf,cc,1,4.0
+e2e within 0.5%,gwo_rbf,cc,2,0.0
+e2e within 0.5%,gwo_rbf,cc,3,2.0
+e2e within 0.5%,gwo_rbf,cc,4,2.0
+e2e within 0.5%,gwo_rbf,nc,0,2.0
+e2e within 0.5%,gwo_rbf,nc,1,2.0
+e2e within 0.5%,gwo_rbf,nc,2,0.0
+e2e within 0.5%,gwo_rbf,nc,3,2.0
+e2e within 0.5%,gwo_rbf,nc,4,2.0
+e2e within 0.5%,gwo_rbf,none,0,10.0
+e2e within 0.5%,gwo_rbf,none,1,8.0
+e2e within 0.5%,gwo_rbf,none,2,8.0
+e2e within 0.5%,gwo_rbf,none,3,8.0
+e2e within 0.5%,gwo_rbf,none,4,8.0
+e2e within 0.5%,ml,none,0,10.0
+e2e within 0.5%,ml,none,1,8.0
+e2e within 0.5%,ml,none,2,8.0
+e2e within 0.5%,ml,none,3,8.0
+e2e within 0.5%,ml,none,4,8.0
+e2e within 0.5%,mmse,none,0,
+e2e within 0.5%,mmse,none,1,
+e2e within 0.5%,mmse,none,2,
+e2e within 0.5%,mmse,none,3,
+e2e within 0.5%,mmse,none,4,
+e2e within 0.5%,mmse_sic,none,0,
+e2e within 0.5%,mmse_sic,none,1,
+e2e within 0.5%,mmse_sic,none,2,
+e2e within 0.5%,mmse_sic,none,3,
+e2e within 0.5%,mmse_sic,none,4,

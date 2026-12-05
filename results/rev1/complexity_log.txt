@@ -1,0 +1,17 @@
+                        model  parameters  memory_kB  flops_per_forecast  infer_ms_per_forecast_batch  infer_ms_single  train_s
+0         GWO-RBFNN (K = 129)        3484    27.2188             11997.0                       0.0012           0.0331  59.8168
+1                       Ridge          26     0.2031                50.0                       0.0002           0.0876   0.1241
+2  SVR (1861 support vectors)       48387   378.0234            173073.0                       0.1091           0.2502   4.3105
+3              GBM (92 trees)       16836   131.5312               924.0                       0.0051           0.6829   0.4629
+4                    ANN (64)        1729    13.5078              3328.0                       0.0004           0.1019   1.9264
+5             DNN (128-64-32)       13697   107.0078             26944.0                       0.0011           0.1190   2.0625
+6                         RNN        7041    27.5039            166080.0                       0.0073           0.3269  12.9799
+7                        LSTM       21633    84.5039            651456.0                       0.0177           0.3570  25.8384
+8                         GRU       16769    65.5039            489664.0                       0.0168           0.5817  33.3441
+9                         CNN        5249    20.5039            131264.0                       0.0053           0.2372  15.4995
+   detector  flops_per_frame_single_round  ms_per_frame_single_round  memory_kB  ms_per_frame_cc_0dB  ms_per_frame_nc_0dB
+0      MMSE                  2.184533e+04                     0.0997        0.5                  NaN                  NaN
+1  MMSE-SIC                  4.454400e+04                     0.6592        0.5                  NaN                  NaN
+2        ML                  2.682880e+05                     1.3151       16.0               6.4478               6.2297
+3       RBF                  4.526080e+05                     1.3942       16.0                  NaN                  NaN
+4   GWO-RBF                  1.896448e+06                     5.5289       16.0              25.6998              26.4228

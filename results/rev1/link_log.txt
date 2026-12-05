@@ -1,0 +1,28 @@
+decomp 72 tasks
+[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+[Parallel(n_jobs=2)]: Done  14 tasks      | elapsed:   37.1s
+[Parallel(n_jobs=2)]: Done  68 tasks      | elapsed:  8.4min
+[Parallel(n_jobs=2)]: Done  72 out of  72 | elapsed:  8.8min finished
+saved link_decomposition
+oh 36 tasks
+[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+[Parallel(n_jobs=2)]: Done  14 tasks      | elapsed:  5.9min
+[Parallel(n_jobs=2)]: Done  36 out of  36 | elapsed: 15.8min finished
+saved link_overhearing
+pilots 80 tasks
+[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+[Parallel(n_jobs=2)]: Done  14 tasks      | elapsed:   34.3s
+[Parallel(n_jobs=2)]: Done  68 tasks      | elapsed:  1.9min
+[Parallel(n_jobs=2)]: Done  80 out of  80 | elapsed:  2.0min finished
+saved link_pilots
+chan 480 tasks
+[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+[Parallel(n_jobs=2)]: Done  14 tasks      | elapsed:   34.9s
+[Parallel(n_jobs=2)]: Done  68 tasks      | elapsed:  6.6min
+[Parallel(n_jobs=2)]: Done 158 tasks      | elapsed: 18.0min
+[Parallel(n_jobs=2)]: Done 284 tasks      | elapsed: 35.3min
+[Parallel(n_jobs=2)]: Done 446 tasks      | elapsed: 37.0min
+[Parallel(n_jobs=2)]: Done 480 out of 480 | elapsed: 37.3min finished
+saved link_channels
+[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+[Parallel(n_jobs=2)]: Done   6 out of   6 | elapsed: 14.4min finished
